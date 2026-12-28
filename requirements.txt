@@ -1,0 +1,7 @@
+duckdb>=1.1
+numpy
+pandas
+xlsxwriter
+excelize
+playwright
+openpyxl
